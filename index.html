@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6750a4">
+  <title>Как использовать музыку с пользой</title>
+  <style>
+    :root{
+      color-scheme:light;
+      --bg:#f6f1fb; --surface:#fffbff; --surface2:#eee7f7;
+      --primary:#6750a4; --on-primary:#fff; --ink:#211b2d;
+      --muted:#625b71; --outline:#d8cfe2; --accent:#dce2ff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+    .topbar{background:var(--primary);color:white;padding:15px 22px;font-weight:650;letter-spacing:.2px}
+    main{max-width:850px;margin:34px auto;padding:0 18px 50px}
+    .hero{background:linear-gradient(135deg,#e9ddff,#dfe6ff);border-radius:32px;padding:34px 30px;margin-bottom:22px}
+    .eyebrow{font-size:.82rem;text-transform:uppercase;letter-spacing:1.5px;font-weight:750;color:#51436f}
+    h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.12;margin:12px 0;color:#211b2d}
+    .hero p{margin:12px 0 0;color:#51485f;max-width:620px}
+    .section-title{font-size:1.25rem;margin:28px 4px 14px}
+    .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .card{background:var(--surface);border:1px solid var(--outline);border-radius:24px;padding:20px}
+    .num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:14px;background:var(--surface2);color:var(--primary);font-weight:800;margin-bottom:12px}
+    .card h2{font-size:1.08rem;line-height:1.35;margin:0 0 8px}
+    .card p{margin:0;color:var(--muted)}
+    .tip{background:#e5e9ff;border-radius:24px;padding:22px;margin-top:18px;color:#282744}
+    .tip strong{display:block;margin-bottom:5px}
+    footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:28px}
+    @media(max-width:600px){main{margin:18px auto}.hero{padding:27px 22px}.cards{grid-template-columns:1fr}.card{padding:18px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">Музыка с пользой</header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Небольшая памятка</div>
+      <h1>Как использовать музыку с пользой</h1>
+      <p>Подбирайте музыку под ситуацию, прислушивайтесь к себе и не забывайте об окружающем мире.</p>
+    </section>
+
+    <h2 class="section-title">8 полезных рекомендаций</h2>
+    <section class="cards" aria-label="Рекомендации">
+      <article class="card"><div class="num">01</div><h2>Для отдыха</h2><p>Выбирайте композиции, которые лично вам помогают расслабиться.</p></article>
+      <article class="card"><div class="num">02</div><h2>Для тренировок</h2><p>Подбирайте энергичную музыку с комфортным ритмом.</p></article>
+      <article class="card"><div class="num">03</div><h2>Во время учёбы</h2><p>Проверяйте, не мешает ли музыка сосредоточиться.</p></article>
+      <article class="card"><div class="num">04</div><h2>Создавайте плейлисты</h2><p>Делайте отдельные плейлисты для отдыха, спорта и прогулок.</p></article>
+      <article class="card"><div class="num">05</div><h2>Открывайте новое</h2><p>Знакомьтесь с новыми жанрами и исполнителями.</p></article>
+      <article class="card"><div class="num">06</div><h2>Берегите слух</h2><p>Не слушайте музыку слишком громко и делайте перерывы.</p></article>
+      <article class="card"><div class="num">07</div><h2>На улице</h2><p>Сохраняйте внимание к транспорту и окружающим звукам.</p></article>
+      <article class="card"><div class="num">08</div><h2>Выбирайте своё</h2><p>Ориентируйтесь на собственные ощущения, а не только на музыкальные тренды.</p></article>
+    </section>
+
+    <aside class="tip"><strong>Главная мысль</strong>Музыка может помогать отдыхать, тренироваться и создавать настроение. Главное — выбирать её осознанно и слушать безопасно.</aside>
+    <footer>Памятка к итоговому проекту «Чем полезна музыка для человека?»</footer>
+  </main>
+</body>
+</html>
